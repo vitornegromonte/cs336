@@ -1,0 +1,29 @@
+[project]
+name = "cs336"
+version = "0.1.0"
+description = "Ligia's study group of LLMs and Inference Engineering"
+readme = "README.md"
+authors = [
+    { name = "Vitor Negromonte", email = "vitorncabral@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "einx>=0.4.3",
+    "jax>=0.12.1",
+    "jaxtyping>=0.3.11",
+    "psutil>=7.2.2",
+    "pytest>=9.2.0",
+    "regex>=2026.11.30",
+    "ruff>=0.17.6",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "ty>=1.0.0",
+]
+
+[project.scripts]
+cs336 = "cs336:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
